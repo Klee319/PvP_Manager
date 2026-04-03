@@ -1,0 +1,35 @@
+name: PvPManager
+version: "${version}"
+main: com.github.pvpmanager.PvPManagerPlugin
+description: PvP Arena Manager with WorldGuard integration
+api-version: "1.21"
+author: Klee319
+
+dependencies:
+  server:
+    WorldGuard:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    WorldEdit:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    Vault:
+      load: BEFORE
+      required: false
+      join-classpath: true
+
+permissions:
+  pvpmanager.use:
+    description: Basic PvP commands
+    default: true
+  pvpmanager.admin:
+    description: Admin PvP commands
+    default: op
+  pvpmanager.*:
+    description: All permissions
+    default: op
+    children:
+      pvpmanager.use: true
+      pvpmanager.admin: true

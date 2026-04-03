@@ -1,0 +1,37 @@
+prefix: "<dark_red>[PvP]</dark_red> "
+
+hp-update-interval: 4
+
+countdown-seconds: 5
+
+terrain-restore: true
+
+time-mode-duration: 300
+
+default-invincibility-seconds: 3
+
+default-extra-health: 0
+
+betting:
+  enabled: true
+  min-bet: 100.0
+  max-bet: 10000.0
+
+messages:
+  match-start: "<gold><bold>試合開始！</bold></gold>"
+  match-end: "<gold>チーム <color> の勝利！</gold>"
+  match-draw: "<yellow>引き分け！勝者なし。</yellow>"
+  countdown: "<yellow>開始まで <seconds>秒...</yellow>"
+  countdown-cancel: "<red>カウントダウンがキャンセルされました！</red>"
+  team-join: "<green>チーム <color> に参加しました。</green>"
+  team-exit: "<yellow>チームから脱退しました。</yellow>"
+  bet-placed: "<green><amount> を チーム <color> に賭けました。</green>"
+  bet-cancelled: "<yellow>賭けをキャンセルしました。<amount> を返金しました。</yellow>"
+  no-permission: "<red>権限がありません。</red>"
+  session-not-found: "<red>セッション '<id>' が見つかりません。</red>"
+  non-members-in-region: "<red>リージョン内にチーム外のプレイヤーがいます！</red>"
+  penalty-applied: "<red>エリア外に出ました！ライフ-1</red>"
+  team-full: "<red>チームが満員です！（最大 <max>人）</red>"
+
+database:
+  file: "data.db"
